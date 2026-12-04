@@ -13,6 +13,4 @@ Concluinte do curso **Técnico em Informática no CEFET-MG (Campus Contagem)**, 
 - **Modermaps** *(repositório privado — TCC aprovado)*: Aplicativo mobile full-stack (React Native, TypeScript, Expo, NestJS e PostgreSQL) que mapeia marcos arquitetônicos modernistas de Belo Horizonte.
 - **CEFETUR:** Aplicação web de agência de viagens desenvolvida em PHP, HTML5 e Bootstrap 5, com filtragem dinâmica e gerenciamento de reservas via sessão.
 
-#### 📊 Estatísticas
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=carlosafsv368&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=carlosafsv368&layout=compact&theme=tokyonight&hide_border=true)
+
