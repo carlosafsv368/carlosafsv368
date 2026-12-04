@@ -1,6 +1,6 @@
 ### Olá, eu sou o Carlos 👋
 
-Concluinte do curso **Técnico em Informática no CEFET-MG (Campus Contagem)**, em busca de estágio em desenvolvimento de software — com foco em backend, desenvolvimento web e programação de sistemas.
+Concluinte do curso **Técnico em Informática no CEFET-MG (Campus Contagem)**, em busca de estágio em desenvolvimento de software — com foco em backend e programação de sistemas.
 
 #### 🛠️ Tecnologias & Ferramentas
 - **Linguagens:** Java, C / C++11, PHP, SQL
